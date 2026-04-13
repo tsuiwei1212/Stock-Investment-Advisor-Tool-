@@ -1,0 +1,6 @@
+Thank you. It is almost what I am looking for. I have several adjustment need to make.
+1. For the expensive zone, cheap zone, and fail value zone you created, could you make the zone dynamic, or moroever, create the calculation that measure the expensive zone and fair value zone and cheap zone by daily.
+Also make a color coding more distinct to each others
+2.Could you remove live trading part for now? I will like to keep the robinhood part for my portfolio review. 
+Instead, replace the live trading part with a strategy suggestion. Like, give a suggestion on how to trade or enhance my portfolio based on several factors.
+Factors could improve by you (you can use you own logic or your LLM model, and also based on greed and fear index..etc). I will also help improve this part in the future but you can first build the basinc structure of this.
